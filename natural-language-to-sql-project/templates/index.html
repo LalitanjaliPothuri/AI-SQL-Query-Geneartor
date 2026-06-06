@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Natural Language to SQL Analyzer</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+<div class="container">
+    <header>
+        <h1>Natural Language to SQL Analyzer</h1>
+        <p>Type a natural language question and get an automatically generated SQL query with results.</p>
+    </header>
+
+    <label for="question">Ask your database question:</label>
+    <textarea id="question" placeholder="e.g. Show me the highest paid employees"></textarea>
+
+    <button id="generate-button">Generate SQL</button>
+
+    <section class="output">
+        <h2>Generated SQL</h2>
+        <pre id="sql-box">Your SQL will appear here.</pre>
+    </section>
+
+    <section class="output">
+        <h2>Query Result</h2>
+        <div id="result-box">Results from the SQL query will appear here.</div>
+    </section>
+</div>
+
+<script src="/static/js/script.js"></script>
+</body>
+</html>
